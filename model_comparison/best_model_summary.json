@@ -1,0 +1,8 @@
+{
+  "best_model": "LightGBM",
+  "best_accuracy": 1.0,
+  "best_r2": 0.9211979487756579,
+  "best_mae": 0.08521370502138598,
+  "total_models_tested": 15,
+  "comparison_date": "2025-12-04T12:14:00.012095"
+}

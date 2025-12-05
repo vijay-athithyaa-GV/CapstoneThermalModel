@@ -1,0 +1,8 @@
+{
+  "best_model": "HistGBR",
+  "best_accuracy": 1.0,
+  "best_r2": 0.949549218163769,
+  "best_mae": 0.06277337340226886,
+  "total_models_tested": 15,
+  "comparison_date": "2025-12-04T10:35:29.699130"
+}
