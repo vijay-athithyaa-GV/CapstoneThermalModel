@@ -12,6 +12,8 @@ from busbar.features import preprocess_image_to_features
 from busbar.model_lightgbm import LightGBMModel
 from busbar.thermal_validator import validate_before_processing
 
+from preprocess_clahe import returnName
+
 
 def test_lightgbm(image_path: str, model_dir: str = "artifacts_lightgbm", strict: bool = True):
     """
@@ -159,16 +161,16 @@ def test_lightgbm(image_path: str, model_dir: str = "artifacts_lightgbm", strict
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
+    """if len(sys.argv) < 2:
         print("Usage: python test_lightgbm.py <image_path> [model_dir] [--warn-only]")
         print("\nOptions:")
         print("  --warn-only: Warn about non-thermal images but still process them")
         print("\nExample:")
         print("  python test_lightgbm.py HighLoad/IMG-20251105-WA0086.jpg")
         print("  python test_lightgbm.py my_image.jpg artifacts_lightgbm")
-        sys.exit(1)
+        sys.exit(1)"""
     
-    image_path = sys.argv[1]
+    image_path = returnName() #sys.argv[1]
     model_dir = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else "artifacts_lightgbm"
     strict = "--warn-only" not in sys.argv
     
